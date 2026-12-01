@@ -1,6 +1,6 @@
 {
-  "version": "101",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/3943b5963a254778fe9ad86c65d60ecf806521b6/update/Ferro.ex_",
-  "sha256": "79c4ac2e6fa9c46c5f371af5d9a935670c860dc832eb5fc5e736c028235ec44d",
-  "notes": "BUILD 101\n- /spawn dummy: a Test Dummy at your crosshair. Stands still, takes hits (hit markers, blood), never dies.\n- /spawn dummy moving: a Moving Dummy. Moves, strafes and aims at you like a scientist, never shoots, never dies."
+  "version": "102",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/d4414d74a779f78bc7b4917d9746710820b3150a/update/Ferro.ex_",
+  "sha256": "6e180b2b08667b5f645eaccb0b319316ae54be29dc902b11ad39fc6897593177",
+  "notes": "BUILD 102  -  Tank\n- New vehicle: Tank. Truck-sized, buy it at the Mechanic's Garage (4000 bare / 4355 with engine and fuel), or /car tank.\n- War Thunder style: third-person camera on the mouse, W/S drive, A/D turn on the tracks (pivots in place), the turret slowly turns the gun onto your crosshair. The ring shows where the gun is actually pointing.\n- LMB main cannon (fires rockets from the hatch, 5 s reload), SPACE coaxial machine gun (5.56 / explosive 5.56), hold RMB for the gunner's sight (zoomed).\n- Tracks are real links running round the wheels at each side's own speed; road wheels ride up and down on their arms over the ground.\n- 4000 HP, bullets barely scratch it, you're protected inside."
 }
