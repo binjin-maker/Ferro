@@ -1,6 +1,6 @@
 {
-  "version": "104",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/392ae1c9a93e68923c74d94b23e34236e46a8430/update/Ferro.ex_",
-  "sha256": "2e0145466c79e3783033eb6f1af4b6cae84119bbb547871e954fcf89594388a5",
-  "notes": "BUILD 104\n- Tank: ammo locker on the front of the right fender (\"Open the ammo locker\"). 1 slot for shells (rockets) and 3 for 5.56 / explosive 5.56; nothing else fits.\n- Tank: no parking brake at all. It drives as soon as the engine runs, and the tracks hold it still on slopes."
+  "version": "105",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/c774c922927e91f5f4cfba4e0f41b282b06c6a10/update/Ferro.ex_",
+  "sha256": "91cdbf2a8b39a90ebc2a70e969c491dec3513392e7c98e992db4d53e9c271122",
+  "notes": "BUILD 105  -  Military Base, LMV\n- New place: MILITARY BASE. A walled compound with guard towers, barracks, HQ, a motor pool and a hangar, held by heavy scientists in large numbers, heavy turrets and sentries. Elite and military crates inside.\n- The Tank is behind the hangar's vault door (3 C4). It is the only way to get one now: it is no longer sold at the Mechanic's Garage.\n- New vehicle: LMV. Armoured 4x4 light tank on big off-road wheels, 2800 HP, faster than the tank. Twin machine gun turret (guns fire by turns) on the roof, aimed with the mouse like the tank; LMB fires, RMB sight. Explosive 5.56 only, from a 2-slot ammo crate on its left side. Parked in the base's motor pool.\n- There is only ever one Tank and one LMV. They start at the base, and when one is destroyed a new one turns up there 20 minutes later."
 }
