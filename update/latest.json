@@ -1,6 +1,6 @@
 {
-  "version": "105",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/c774c922927e91f5f4cfba4e0f41b282b06c6a10/update/Ferro.ex_",
-  "sha256": "91cdbf2a8b39a90ebc2a70e969c491dec3513392e7c98e992db4d53e9c271122",
-  "notes": "BUILD 105  -  Military Base, LMV\n- New place: MILITARY BASE. A walled compound with guard towers, barracks, HQ, a motor pool and a hangar, held by heavy scientists in large numbers, heavy turrets and sentries. Elite and military crates inside.\n- The Tank is behind the hangar's vault door (3 C4). It is the only way to get one now: it is no longer sold at the Mechanic's Garage.\n- New vehicle: LMV. Armoured 4x4 light tank on big off-road wheels, 2800 HP, faster than the tank. Twin machine gun turret (guns fire by turns) on the roof, aimed with the mouse like the tank; LMB fires, RMB sight. Explosive 5.56 only, from a 2-slot ammo crate on its left side. Parked in the base's motor pool.\n- There is only ever one Tank and one LMV. They start at the base, and when one is destroyed a new one turns up there 20 minutes later."
+  "version": "106",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/dbb7d11a6b10c54af0de49e8bf63c62f332660ba/update/Ferro.ex_",
+  "sha256": "44b6e65464203f5428cf7c6c7afb164bb6d0bd1c142125ec1a4fd0aa3b65045d",
+  "notes": "BUILD 106\n- LMV: camera sits higher and further back so the gun mount no longer blocks your view; the shield is lower too.\n- LMV: turret turns and elevates much faster, so it keeps up with the crosshair.\n- LMV: rounds hit far harder (70) and each one bursts with a real explosion.\n- LMV / Tank: removed the extra useless slot in the ammo crate / locker (existing ones are trimmed if that slot is empty)."
 }
