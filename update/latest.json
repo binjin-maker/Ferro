@@ -1,6 +1,6 @@
 {
-  "version": "103",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/4857f385c16431795d44d8e6cd89f8b29f44670a/update/Ferro.ex_",
-  "sha256": "6f07c8fb28ea411cab58d1836085b9225fc01ba98340fe852da23a531724c3e2",
-  "notes": "BUILD 103\n- Fix: P parking brake (and N headlamps) work in the tank again."
+  "version": "104",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/392ae1c9a93e68923c74d94b23e34236e46a8430/update/Ferro.ex_",
+  "sha256": "2e0145466c79e3783033eb6f1af4b6cae84119bbb547871e954fcf89594388a5",
+  "notes": "BUILD 104\n- Tank: ammo locker on the front of the right fender (\"Open the ammo locker\"). 1 slot for shells (rockets) and 3 for 5.56 / explosive 5.56; nothing else fits.\n- Tank: no parking brake at all. It drives as soon as the engine runs, and the tracks hold it still on slopes."
 }
