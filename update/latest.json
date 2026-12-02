@@ -1,6 +1,6 @@
 {
-  "version": "106",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/dbb7d11a6b10c54af0de49e8bf63c62f332660ba/update/Ferro.ex_",
-  "sha256": "44b6e65464203f5428cf7c6c7afb164bb6d0bd1c142125ec1a4fd0aa3b65045d",
-  "notes": "BUILD 106\n- LMV: camera sits higher and further back so the gun mount no longer blocks your view; the shield is lower too.\n- LMV: turret turns and elevates much faster, so it keeps up with the crosshair.\n- LMV: rounds hit far harder (70) and each one bursts with a real explosion.\n- LMV / Tank: removed the extra useless slot in the ammo crate / locker (existing ones are trimmed if that slot is empty)."
+  "version": "107",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/1e0f781bfce659f767cf685ff6df3016368ba15f/update/Ferro.ex_",
+  "sha256": "f52c0cf24db62f1db0a4f31cf481cf2e818935b780c029edb8793af8c2818d7a",
+  "notes": "BUILD 107\n- The LMV now waits in the Arms Depot vault (behind its vault door) instead of the military base motor pool. The vault was cleared down the middle so it can drive out once the door is blown.\n- LMV: gun shield plates turned the right way (front plate leans back, side wings sweep back)."
 }
