@@ -1,6 +1,6 @@
 {
-  "version": "112",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/d586937d619391dcc7af1123dfdf05c803016c34/update/Ferro.ex_",
-  "sha256": "92c21ba7a816d045579fac0f063a902028527c12ba232cd49669f44683179026",
-  "notes": "BUILD 112  -  Missile tweaks\n- Missile truck fires one missile per launch now; the other stays on the rail for the next one.\n- Missiles fly slower (about 7 s to a LAM's full reach, 13 s for a LANM's) and boost off the rail more gently.\n- No smoke trail until the missile is clear of the rail and in the air; no smoke cloud round the truck at launch.\n- Mushroom clouds clear away after about a minute and a half, and the reactor's fire burns out after a couple of minutes."
+  "version": "113",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/c7eff556022b01be5bf935b4a83cae51042d578c/update/Ferro.ex_",
+  "sha256": "8174ccfd48fd81b215e1192095c17fa9445bbde88d3765b0a8f00f4a5a09bc99",
+  "notes": "BUILD 113  -  Cloud sizes\n- A LANM's mushroom cloud is now smaller than the reactor's and clears in about forty seconds.\n- The reactor meltdown throws up the biggest cloud, which stands for about a minute and a half."
 }
