@@ -1,6 +1,6 @@
 {
-  "version": "118",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/48636d9d136ce9cc90b444c72e35d07e6d140937/update/Ferro.ex_",
-  "sha256": "3876242197b7328c5a47828ceccdbced5342c71cc2cf7f2c252b7516fbc7c9d9",
-  "notes": "BUILD 118  -  Fixes\n- The Sherman's hull is lower (a quarter metre off the roof), with the turret, hatches, stars and everything on it brought down to match.\n- The chaingun's barrels now come out of a proper rotor housing on the front of the gun instead of hanging off the receiver."
+  "version": "119",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/41cf475f51bc578d9c5d5027457bd90e97659f7e/update/Ferro.ex_",
+  "sha256": "d029869ef60a4561117bda509de5594e5b6cd69d95991b2fed0abdb820a26572",
+  "notes": "BUILD 119  -  Worlds, dozers, drill\n- Worlds: PLAY on the title opens a world list. Make new named worlds, pick one to play, delete with a double click. Your old save became \"World 1\".\n- Dozer blade for every car and tank: button under the hood, price scales with the vehicle's size. Hits cost less speed and damage; breakable things in front take a blow from weight x speed, and the closer one is to holding, the more it slows you. Tanks plough straight through trees.\n- Trees now actually fall over when cut down or ploughed, then sink away after a while.\n- New tool: Drill. Hold to spin it up; patches vehicles fast, 2 steel a patch (a bit less than a wrench hit), wears out quickly. New resource: Steel (15 frags + 4 scrap at a level 1 bench).\n- Prairie Tank is a lot smaller (about 4.5 m long vs the tank's 5.4) and its camera sits higher so you can see past the turret.\n- LMV: takes regular 5.56 too (explosive first), Extra Capacity fitting (4 belt boxes), a small box's worth of cargo, and an optional armor plate slot that only adds toughness.\n- Tank: the pack on the turret's back holds 4 items.\n- Fuel tanks are sized per vehicle (bike 50 up to tank 500) and burn rates scale with size.\n- Scope: only the circle you can see through is drawn while scoped, which cuts the zoom lag.\n- RBMK no longer has outpost sentry turrets."
 }
