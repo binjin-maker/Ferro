@@ -1,6 +1,6 @@
 {
-  "version": "121",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/9375540021fd40eb2e0cac7ecf5c9aadb16ecf6e/update/Ferro.ex_",
-  "sha256": "cee40f7c577e25f5973ccac07d533aeadd2dba1af1ccfec14739372858f8ba74",
-  "notes": "BUILD 121  -  LMV\n- The LMV's cargo box from build 119 is gone. It keeps the 5.56 belt boxes (4 with Extra Capacity) and the optional armor plate, which is still under the hood.\n- Anything already stored in an LMV's cargo still shows so you can take it out; the slots disappear once they're empty. A plate fitted in build 119 moves to the new plate slot on its own."
+  "version": "122",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/400c8382ac58414d4830fdf9084fb33fb407d069/update/Ferro.ex_",
+  "sha256": "4abfbfad81f6d9d802576555bfaf55038226798c30fa6e98f2108045ba8a64ad",
+  "notes": "BUILD 122  -  Steel recipes\n- Higher-tier recipes now take steel instead of piles of metal fragments:\n  - Armor plates: low 15 steel + 10 scrap, standard 40 steel + 20 scrap, high density 60 steel + 10 HQM + 40 scrap.\n  - Better engine parts: 6 steel (5 for spark plugs) at mid quality, 10 steel (8 for spark plugs) at high quality, HQM as before.\n  - Jack 10, garage door 15, chainsaw and jackhammer 12, drill 10, LAM rocket 15 steel.\n- Steel is made at a level 1 workbench from 15 metal fragments + 4 scrap."
 }
