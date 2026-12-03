@@ -1,6 +1,6 @@
 {
-  "version": "120",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/bae800bf8100a67ad1b2a528352b030c9783d108/update/Ferro.ex_",
-  "sha256": "2885f429131a4750426bdda3a46ab22f14f0ac172ba5e3b6c7e233d9d20295ff",
-  "notes": "BUILD 120  -  Fix\n- Guns (and vehicle guns) no longer fire by themselves. The game now checks with Windows whether the mouse button is really held, so a missed button release can't leave the trigger stuck down."
+  "version": "121",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/9375540021fd40eb2e0cac7ecf5c9aadb16ecf6e/update/Ferro.ex_",
+  "sha256": "cee40f7c577e25f5973ccac07d533aeadd2dba1af1ccfec14739372858f8ba74",
+  "notes": "BUILD 121  -  LMV\n- The LMV's cargo box from build 119 is gone. It keeps the 5.56 belt boxes (4 with Extra Capacity) and the optional armor plate, which is still under the hood.\n- Anything already stored in an LMV's cargo still shows so you can take it out; the slots disappear once they're empty. A plate fitted in build 119 moves to the new plate slot on its own."
 }
