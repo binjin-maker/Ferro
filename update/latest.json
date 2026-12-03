@@ -1,6 +1,6 @@
 {
-  "version": "123",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/c86d2a0cfb84ded42f7801590d9a8fecb1a042b8/update/Ferro.ex_",
-  "sha256": "acf79ff9c120a0be3f2e1354952bfff95c7664a266c82b5cbf905a3d3ce55ef1",
-  "notes": "BUILD 123  -  Dozer fix\n- The dozer blade only hits what the vehicle would actually run into. Things you can drive through (and open doors) no longer slow you down or take damage.\n- Trees on the slope above or below you are left alone, and a blade never rams the trailer or car it is towing."
+  "version": "124",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/05accacee889101e0695f5fad14edced9a693123/update/Ferro.ex_",
+  "sha256": "8631c3a46c78de0ab939989c5a51288b1b023bc4abfb6967f671346fab10f7a1",
+  "notes": "BUILD 124  -  Multiplayer\n- Host a world as a server: PLAY > pick a world > HOST AS SERVER. Set a server title, a server code (empty = public), your own dev code and a location.\n- JOIN SERVER on the title: servers on your network show up by themselves; over the internet, type the host's address. The host forwards port 27500 (TCP).\n- Optional server list: run the FerroList program on one always-on machine and put its address in SERVER LIST ADDRESS; every server that announces to it shows for everyone, with title, players and location.\n- Other players have full character models (clothes, held item, walking, sitting in vehicles, lying dead) and name tags.\n- Shared between everyone: building, boxes and everything placed, loot, trees and nodes, vehicles, animals and scientists, time and weather, explosions, gunfire, chat. Players can hurt each other.\n- On a server /dev takes the host's dev code, not 2323. Menus no longer pause the game while on a server.\n- On someone else's server your character is saved on your own PC.\n- Not shared yet: raiders and patrols (host only sees them), rockets and missiles in flight (the blast is shared), other players' swing and reload animations, passengers in one vehicle."
 }
