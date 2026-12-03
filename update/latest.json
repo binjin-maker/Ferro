@@ -1,6 +1,6 @@
 {
-  "version": "122",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/400c8382ac58414d4830fdf9084fb33fb407d069/update/Ferro.ex_",
-  "sha256": "4abfbfad81f6d9d802576555bfaf55038226798c30fa6e98f2108045ba8a64ad",
-  "notes": "BUILD 122  -  Steel recipes\n- Higher-tier recipes now take steel instead of piles of metal fragments:\n  - Armor plates: low 15 steel + 10 scrap, standard 40 steel + 20 scrap, high density 60 steel + 10 HQM + 40 scrap.\n  - Better engine parts: 6 steel (5 for spark plugs) at mid quality, 10 steel (8 for spark plugs) at high quality, HQM as before.\n  - Jack 10, garage door 15, chainsaw and jackhammer 12, drill 10, LAM rocket 15 steel.\n- Steel is made at a level 1 workbench from 15 metal fragments + 4 scrap."
+  "version": "123",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/c86d2a0cfb84ded42f7801590d9a8fecb1a042b8/update/Ferro.ex_",
+  "sha256": "acf79ff9c120a0be3f2e1354952bfff95c7664a266c82b5cbf905a3d3ce55ef1",
+  "notes": "BUILD 123  -  Dozer fix\n- The dozer blade only hits what the vehicle would actually run into. Things you can drive through (and open doors) no longer slow you down or take damage.\n- Trees on the slope above or below you are left alone, and a blade never rams the trailer or car it is towing."
 }
