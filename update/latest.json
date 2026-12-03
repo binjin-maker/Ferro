@@ -1,6 +1,6 @@
 {
-  "version": "113",
-  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/c7eff556022b01be5bf935b4a83cae51042d578c/update/Ferro.ex_",
-  "sha256": "8174ccfd48fd81b215e1192095c17fa9445bbde88d3765b0a8f00f4a5a09bc99",
-  "notes": "BUILD 113  -  Cloud sizes\n- A LANM's mushroom cloud is now smaller than the reactor's and clears in about forty seconds.\n- The reactor meltdown throws up the biggest cloud, which stands for about a minute and a half."
+  "version": "114",
+  "url": "https://raw.githubusercontent.com/binjin-maker/Ferro/533bb88487887f35d503d719ee88f63f249e4d01/update/Ferro.ex_",
+  "sha256": "cdd284f7a7197223f4e916f9780b5d6db86ae1108a5f4e775afe958a40ba6e49",
+  "notes": "BUILD 114  -  Fixes and engines\n- Fixed missile smoke growing forever until it filled the whole sky (and the same with the reactor fire's smoke).\n- Every kind of vehicle has its own engine now: a raspy flat-four in the buggy, a single-cylinder thumper on the bike, a clattering turbo diesel in the truck, big rig and missile truck, a loping V8 in the armored car, LMV and Jeeper, and a deep twelve-cylinder with a whine in the tank. The car keeps its tired four.\n- Scoped guns (the bolt-action and anything with a scope) turn much slower while you're looking through the scope.\n- Music no longer sputters or cuts out: it's rendered a couple of seconds further ahead.\n- The radio DJs don't talk any more, just the station sting between songs.\n- The hotbar shows a little tag for the loaded ammo type (5.56, EXP, BUCK, HV ...) instead of a picture of the round."
 }
